@@ -1,6 +1,7 @@
 module ph.edu.dlsu.lbycpob.zooapp {
     requires javafx.controls;
     requires javafx.media;
+    requires javafx.fxml;
 
     exports ph.edu.dlsu.lbycpob.zooapp;
     exports ph.edu.dlsu.lbycpob.zooapp.utils;
