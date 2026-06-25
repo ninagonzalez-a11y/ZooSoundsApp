@@ -1,6 +1,6 @@
 package ph.edu.dlsu.lbycpob.zooapp;
 
-import controller.ZooController;
+import ph.edu.dlsu.lbycpob.zooapp.controller.ZooController;
 import javafx.application.Application;
 import javafx.scene.Scene;
 import javafx.stage.Stage;

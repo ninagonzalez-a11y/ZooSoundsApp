@@ -34,7 +34,7 @@ public class AnimalCardView extends VBox {
         // Image ph.edu.dlsu.lbycpob.zooapp.view
         imageView = new ImageView();
         imageView.setFitWidth(140);
-        imag eView.setFitHeight(140);
+        imageView.setFitHeight(140);
         imageView.setPreserveRatio(true);
 
         // Try to load image
